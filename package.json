@@ -1,6 +1,6 @@
 {
   "name": "react-video-all-caption",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "react video player with ability to play all caption format srt, sbv , vtt",
   "main": "dist/index.js",
   "module": "dist/index.es.js",
